@@ -49,17 +49,6 @@ nunca diretamente em `main`. O fluxo é:
 - A branch `fix/all` só deve ser construída depois que todas as 5 branches
   individuais existirem.
 
-### Inicialização (se ainda não houver repositório git)
-
-```bash
-git init
-git add .
-git commit -m "chore: exemplos SOLID com violações intencionais"
-```
-
-A partir daí, `main` (ou `master`) já conterá as falhas, e cada correção
-seguirá o fluxo descrito acima.
-
 ## Fluxo de interação esperado
 
 O usuário fará perguntas como:
